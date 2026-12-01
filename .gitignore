@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+# Environments
+.venv/
+venv/
+env/
+.env
+# Jupyter
+.ipynb_checkpoints/
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# NOTE: models/*.pkl is intentionally NOT ignored (the pickled pipeline is a deliverable)
